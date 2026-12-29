@@ -3,11 +3,11 @@ import os
 
 import aws_cdk as cdk
 
-from aws.aws_stack import AwsStack
+from product_api.product_api_stack import ProductApiStack
 
 
 app = cdk.App()
-AwsStack(app, "AwsStack",
+ProductApiStack(app, "ProductApiStack",
     # If you don't specify 'env', this stack will be environment-agnostic.
     # Account/Region-dependent features and context lookups will not work,
     # but a single synthesized template can be deployed anywhere.

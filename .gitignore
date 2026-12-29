@@ -7,3 +7,6 @@ __pycache__
 # CDK asset staging directory
 .cdk.staging
 cdk.out
+
+# Pydantic bundle for AWS lambdas
+lambda_layer/python/
