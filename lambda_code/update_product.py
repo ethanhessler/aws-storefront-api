@@ -10,7 +10,7 @@ def handler(event, context):
         product_id = event.get('pathParameters', {}).get('id')
         
         if not product_id:
-            return create_error_response(400, 'Product id is required')
+            return create_response(400, 'Product id is required')
         
         raw_data = json.loads(body)
         

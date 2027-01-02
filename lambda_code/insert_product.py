@@ -11,7 +11,7 @@ def handler(event, context):
         
         # Prevent clients from specifying their own ID
         if 'id' in item:
-            return create_error_response(400, 'Product id is not allowed')
+            return create_response(400, 'Product id is not allowed')
         
         # Generate unique ID
         product_id = str(uuid.uuid4())
